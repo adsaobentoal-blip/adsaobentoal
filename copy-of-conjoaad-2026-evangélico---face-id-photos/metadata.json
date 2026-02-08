@@ -1,0 +1,7 @@
+{
+  "name": "Copy of CONJOAAD 2026 EVANGÉLICO - Face ID Photos",
+  "description": "Uma plataforma moderna para congressistas encontrarem suas fotos do evento usando reconhecimento facial inteligente com IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
